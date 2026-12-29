@@ -18,6 +18,6 @@ Groups building records into map grid cells and scores each cell's heat risk fro
 Python, Pandas, NumPy, Scikit-learn, Matplotlib and Folium.
 
 ## Limits
-The weights are a modelling choice and are not validated against measured temperatures. The building data is not included, so the notebook will not run without it.
+The weights are a modelling choice and are not validated against measured temperatures. The building data is not included, so the notebook will not run without it: it reads `My_District_Data.csv`, one row per building. The counts above are from its saved output and cannot be reproduced from this repository.
 
 Details: [docs/DETAILS.md](docs/DETAILS.md)
